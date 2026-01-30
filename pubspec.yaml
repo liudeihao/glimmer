@@ -1,0 +1,39 @@
+name: glimmer
+description: "捕捉那些还没来得及成为想法的东西"
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.2.1
+  path_provider: ^2.1.5
+  uuid: ^4.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.7
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#171932"    # 设置为你的 App 主色调（与 Splash 一致）
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png" # 前景图（透明背景）
+
+flutter_native_splash:
+  color: "#171932"  # 或选择你的颜色
+  # color_dark: "#78909C"  # 深色主题（可选）
+  # image: assets/splash.png  # 如果要加图片
+  android_12:
+  #   image: assets/splash_android12.png
+    icon_background_color: "#171932"
